@@ -1,0 +1,1 @@
+# Keep PhotoCraft model classes

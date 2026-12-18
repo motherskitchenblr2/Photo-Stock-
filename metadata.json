@@ -1,0 +1,8 @@
+{
+  "name": "PhotoCraft",
+  "description": "Clean-room layered image editor with brushes, blend modes, non-destructive adjustment layers, live filters, vector shapes, type layers, and export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
